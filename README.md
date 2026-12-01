@@ -59,13 +59,13 @@ timeline
               : B.Tech — Computer & Communication Engineering
     2023      : ISRO — Space Applications Centre (SAC)
               : Research Intern · Ahmedabad, India
-              : Cloud Segmentation · Image Captioning · Published @ Springer 2024
+              : Cloud Segmentation · Image Captioning · Published @ IEEE SCES 2024 & Springer ISMS 2023
     2024      : DRDO — SSPL
               : Research & Technical Intern · New Delhi, India
-              : Military Vehicle Detection · YOLOv8 · Published @ IEEE SCES 2024
+              : Military Vehicle Detection · YOLOv8 · Published @ CRC Press 2026
     2025-2027 : Northeastern University
               : MS Data Science · Silicon Valley Campus
-              : TA for CS5800 Algorithms · Jan–May 2026
+              : TA for CS5800 Algorithms · Jan–Aug 2026
 ```
 
 ---
@@ -196,7 +196,7 @@ timeline
 │  🛰️  ISRO (SAC)          →  98% accuracy · 93% Dice · BLEU-1 0.8406            │
 │  🔬  DRDO (SSPL)         →  80.41% mAP · 22% faster inference · 96.5% cls acc  │
 │  🩺  Medical Imaging     →  +14% accuracy · AUC 0.9875 · ~300 sample regime    │
-│  📖  Publications        →  IEEE SCES 2024 · Springer LNNS 2024                │
+│  📖  Publications        →  IEEE SCES 2024 · Springer 2023 · CRC Press 2026     │
 │  📚  CS5800 TA @ NEU     →  Algorithms — DP, Greedy, Graph Theory              │
 │  🕺  Motion Generation   →  Text → Sign · 55-joint SMPL-X · 12k samples        │
 │                                                                                  │
