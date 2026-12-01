@@ -196,7 +196,7 @@ timeline
 │  🛰️  ISRO (SAC)          →  98% accuracy · 93% Dice · BLEU-1 0.8406            │
 │  🔬  DRDO (SSPL)         →  80.41% mAP · 22% faster inference · 96.5% cls acc  │
 │  🩺  Medical Imaging     →  +14% accuracy · AUC 0.9875 · ~300 sample regime    │
-│  📖  Publications        →  IEEE SCES 2024 · Springer 2023 · CRC Press 2026     │
+│  📖  Publications        →  IEEE SCES 2024 · Springer 2023 · CRC Press 2026    │
 │  📚  CS5800 TA @ NEU     →  Algorithms — DP, Greedy, Graph Theory              │
 │  🕺  Motion Generation   →  Text → Sign · 55-joint SMPL-X · 12k samples        │
 │                                                                                  │
