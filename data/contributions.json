@@ -1,22 +1,22 @@
 {
   "username": "Aayush99000",
-  "generated_at": "2026-12-25T13:41:22Z",
+  "generated_at": "2026-12-26T12:57:52Z",
   "range": {
     "start": "2025-12-21",
+    "end": "2026-12-26"
+  },
+  "total_contributions": 971,
+  "active_days": 175,
+  "avg_per_active_day": 5.5,
+  "current_streak": {
+    "length": 1,
+    "start": "2026-12-25",
     "end": "2026-12-25"
   },
-  "total_contributions": 931,
-  "active_days": 174,
-  "avg_per_active_day": 5.4,
-  "current_streak": {
-    "length": 0,
-    "start": null,
-    "end": null
-  },
   "longest_streak": {
-    "length": 15,
+    "length": 17,
     "start": "2026-11-29",
-    "end": "2026-12-13"
+    "end": "2026-12-15"
   },
   "best_day": {
     "date": "2026-03-24",
@@ -37,7 +37,7 @@
     },
     {
       "month": "2026-03",
-      "total": 163
+      "total": 143
     },
     {
       "month": "2026-04",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 122
+      "total": 182
     }
   ],
   "days": [
@@ -549,7 +549,7 @@
     },
     {
       "date": "2026-03-25",
-      "count": 5,
+      "count": 2,
       "level": 1
     },
     {
@@ -579,8 +579,8 @@
     },
     {
       "date": "2026-03-31",
-      "count": 17,
-      "level": 2
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-04-01",
@@ -1854,27 +1854,27 @@
     },
     {
       "date": "2026-12-11",
-      "count": 16,
+      "count": 20,
       "level": 2
     },
     {
       "date": "2026-12-12",
-      "count": 6,
-      "level": 1
+      "count": 24,
+      "level": 3
     },
     {
       "date": "2026-12-13",
-      "count": 5,
-      "level": 1
+      "count": 16,
+      "level": 2
     },
     {
       "date": "2026-12-14",
-      "count": 0,
-      "level": 0
+      "count": 11,
+      "level": 1
     },
     {
       "date": "2026-12-15",
-      "count": 1,
+      "count": 4,
       "level": 1
     },
     {
@@ -1884,7 +1884,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 1,
+      "count": 4,
       "level": 1
     },
     {
@@ -1909,7 +1909,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 2,
+      "count": 3,
       "level": 1
     },
     {
@@ -1924,6 +1924,11 @@
     },
     {
       "date": "2026-12-25",
+      "count": 9,
+      "level": 1
+    },
+    {
+      "date": "2026-12-26",
       "count": 0,
       "level": 0
     }
